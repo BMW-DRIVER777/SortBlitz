@@ -92,13 +92,12 @@
       <button id="btn-en" onclick="setLang('en')">English</button>
     </div>
 
-    <!-- WERSJA POLSKA -->
     <div id="content-pl">
       <h1>Polityka prywatności aplikacji SortBlitz</h1>
       <div class="meta">
         <div><strong>Data obowiązywania:</strong> 6 grudnia 2026 r.</div>
-        <div><strong>Twórca / Administrator:</strong> Tymoteusz Bobryk</div>
-        <div><strong>Kontakt:</strong> [TWÓJ_EMAIL@DOMENA.PL]</div>
+        <div><strong>Podmiot publikujący:</strong> Łukasz Bobryk (konto prywatne)</div>
+        <div><strong>Kontakt:</strong> bobryktymek@gmail.com</div>
         <div><strong>Identyfikator aplikacji:</strong> com.bobryk.sortblitz</div>
       </div>
 
@@ -111,7 +110,7 @@
       <h2>2. Jakie dane są przetwarzane i w jakim celu?</h2>
       <ul>
         <li>
-          <strong>Dane przechowywane lokalnie na urządzeniu:</strong> postępy w poziomach i rozdziałach, stan waluty w grze, odblokowane motywy, lokalne zapisy rozgrywki, wprowadzone kody wyzwań oraz preferencje użytkownika (dźwięk, muzyka, język). Dane te są zapisywane wyłącznie w pamięci urządzenia w celu zapewnienia ciągłości gry i nie są wysyłane na własny serwer twórcy. Można je usunąć w dowolnym momencie poprzez wyczyszczenie danych aplikacji w ustawieniach systemu Android lub odinstalowanie Aplikacji.
+          <strong>Dane przechowywane lokalnie na urządzeniu:</strong> postępy w poziomach i rozdziałach, stan waluty w grze, odblokowane motywy i elementy kosmetyczne, lokalne zapisy rozgrywki, wprowadzone kody wyzwań oraz preferencje użytkownika (dźwięk, muzyka, język). Dane te są zapisywane wyłącznie w pamięci urządzenia w celu zapewnienia ciągłości gry i nie są wysyłane na własny serwer twórcy. Można je usunąć w dowolnym momencie poprzez wyczyszczenie danych aplikacji w ustawieniach systemu Android lub odinstalowanie Aplikacji.
         </li>
         <li>
           <strong>Dane przetwarzane przez usługi reklamowe (Google AdMob):</strong> w Aplikacji zintegrowano pakiet <strong>Google Mobile Ads (AdMob)</strong> dostarczany przez Google LLC. SDK reklamowe może automatycznie przetwarzać identyfikator reklamowy urządzenia (Advertising ID), adres IP (przybliżoną lokalizację), informacje o urządzeniu i systemie operacyjnym, dane diagnostyczne oraz informacje o wyświetlaniu i interakcjach z reklamami w celu emisji reklam, pomiaru ich skuteczności oraz zapobiegania nadużyciom.
@@ -125,7 +124,7 @@
 
       <h2>3. Brak własnych baz danych i brak sprzedaży danych</h2>
       <p>
-        Twórca Aplikacji nie prowadzi własnej centralnej bazy danych kont użytkowników oraz nie sprzedaje ani nie wynajmuje danych użytkowników podmiotom trzecim. Dane techniczne lub reklamowe mogą być przetwarzane wyłącznie przez zewnętrznych dostawców infrastruktury i usług (takich jak Google Play oraz Google AdMob) zgodnie z ich regulaminami i obowiązującymi przepisami prawa.
+        Podmiot publikujący Aplikację nie prowadzi własnej centralnej bazy danych kont użytkowników oraz nie sprzedaje ani nie wynajmuje danych użytkowników podmiotom trzecim. Dane techniczne lub reklamowe mogą być przetwarzane wyłącznie przez zewnętrznych dostawców infrastruktury i usług (takich jak Google Play oraz Google AdMob) zgodnie z ich regulaminami i obowiązującymi przepisami prawa.
       </p>
 
       <h2>4. Uprawnienia urządzenia</h2>
@@ -133,16 +132,16 @@
         Aplikacja korzysta wyłącznie z uprawnień niezbędnych do jej działania, w tym z dostępu do internetu (w celu pobierania reklam i komunikacji z usługami Google Play), odtwarzania dźwięku oraz lokalnego zapisu stanu gry.
       </p>
 
-      <h2>5. Prywatność dzieci i małoletnich</h2>
+      <h2>5. Grupa docelowa i prywatność małoletnich</h2>
       <p>
-        Aplikacja jest grą logiczną o charakterze ogólnym. Sposób wyświetlania reklam oraz konfiguracja SDK reklamowego są dostosowane do ustawień grupy docelowej w Google Play Console. W razie pytań dotyczących prywatności rodzice lub opiekunowie prawni mogą skontaktować się pod adresem <strong>[TWÓJ_EMAIL@DOMENA.PL]</strong>.
+        Aplikacja jest grą logiczną o charakterze ogólnym przeznaczoną dla szerszego grona odbiorców (młodzieży i dorosłych), bez kierowania jej wyłącznie do młodszych dzieci. Konfiguracja reklam w Google AdMob oraz ustawienia grupy docelowej w Google Play Console są utrzymywane zgodnie z wymogami platformy. W razie pytań dotyczących prywatności można skontaktować się pod adresem <strong>bobryktymek@gmail.com</strong>.
       </p>
 
       <h2>6. Prawa użytkownika</h2>
       <ul>
         <li>Usunięcie wszystkich lokalnych danych gry poprzez wyczyszczenie danych aplikacji w ustawieniach systemu Android lub jej odinstalowanie.</li>
         <li>Zarządzanie identyfikatorem reklamowym i personalizacją reklam w ustawieniach Google na urządzeniu z systemem Android.</li>
-        <li>Kontakt z twórcą aplikacji pod adresem <strong>[TWÓJ_EMAIL@DOMENA.PL]</strong> w sprawach związanych z prywatnością.</li>
+        <li>Kontakt pod adresem <strong>bobryktymek@gmail.com</strong> w sprawach związanych z prywatnością.</li>
       </ul>
 
       <h2>7. Zmiany Polityki prywatności</h2>
@@ -151,13 +150,12 @@
       </p>
     </div>
 
-    <!-- ENGLISH VERSION -->
     <div id="content-en" class="hidden">
       <h1>Privacy Policy – SortBlitz</h1>
       <div class="meta">
         <div><strong>Effective date:</strong> December 6, 2026</div>
-        <div><strong>Developer / Controller:</strong> Tymoteusz Bobryk</div>
-        <div><strong>Contact:</strong> [YOUR_EMAIL@DOMAIN.COM]</div>
+        <div><strong>Publishing Entity:</strong> Łukasz Bobryk (Individual account)</div>
+        <div><strong>Contact:</strong> bobryktymek@gmail.com</div>
         <div><strong>Application ID:</strong> com.bobryk.sortblitz</div>
       </div>
 
@@ -169,7 +167,7 @@
       <h2>2. Information Processed and Purpose</h2>
       <ul>
         <li>
-          <strong>Locally Stored Data:</strong> level and chapter progress, in-game currency, unlocked themes, local save states, entered challenge codes, and user settings (sound, music, language). This data is stored locally on your device to maintain gameplay continuity and is not transmitted to a proprietary developer server. You can remove it at any time by clearing the App's data in Android settings or uninstalling the App.
+          <strong>Locally Stored Data:</strong> level and chapter progress, in-game currency, unlocked themes and cosmetics, local save states, entered challenge codes, and user settings (sound, music, language). This data is stored locally on your device to maintain gameplay continuity and is not transmitted to a proprietary developer server. You can remove it at any time by clearing the App's data in Android settings or uninstalling the App.
         </li>
         <li>
           <strong>Advertising Services (Google AdMob):</strong> the App integrates <strong>Google Mobile Ads (AdMob)</strong> provided by Google LLC. The advertising SDK may automatically collect and process your device's Advertising ID, IP address (approximate location), device and OS details, diagnostics, and ad impression/interaction data in order to serve ads, measure performance, and prevent fraud.
@@ -181,9 +179,9 @@
         and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a>.
       </p>
 
-      <h2>3. No User Accounts & No Sale of Data</h2>
+      <h2>3. No Proprietary Databases & No Sale of Data</h2>
       <p>
-        The developer does not operate a central user-account database and does not sell or rent user data to third parties. Technical or advertising data is processed only by third-party service providers (such as Google Play and Google AdMob) as necessary to deliver their services in compliance with applicable laws.
+        The publishing entity does not operate a central user-account database and does not sell or rent user data to third parties. Technical or advertising data is processed only by third-party service providers (such as Google Play and Google AdMob) as necessary to deliver their services in compliance with applicable laws.
       </p>
 
       <h2>4. Device Permissions</h2>
@@ -191,16 +189,16 @@
         The App uses only the permissions required for core functionality, including network access (to load ads and communicate with Google Play services), audio playback, and local storage for game saves.
       </p>
 
-      <h2>5. Children's Privacy</h2>
+      <h2>5. Target Audience & Children's Privacy</h2>
       <p>
-        The App is a general-audience puzzle game. Ad serving and SDK settings are configured in accordance with the target audience settings declared in Google Play Console. Parents or legal guardians may contact <strong>[YOUR_EMAIL@DOMAIN.COM]</strong> with any privacy-related inquiries.
+        The App is a general-audience puzzle game intended for general users (teens and adults) rather than marketed specifically to young children. Ad configuration in Google AdMob and target audience settings in Google Play Console are maintained in accordance with platform requirements. For any privacy questions, please contact <strong>bobryktymek@gmail.com</strong>.
       </p>
 
       <h2>6. Your Choices and Rights</h2>
       <ul>
         <li>Delete all local game data by clearing App storage in your Android device settings or uninstalling the App.</li>
         <li>Reset or limit your Advertising ID and ad personalization in your Android device's Google settings.</li>
-        <li>Contact the developer at <strong>[YOUR_EMAIL@DOMAIN.COM]</strong> with any questions regarding this policy.</li>
+        <li>Contact <strong>bobryktymek@gmail.com</strong> with any questions regarding this policy.</li>
       </ul>
 
       <h2>7. Changes to This Privacy Policy</h2>

@@ -1,0 +1,2 @@
+# SortBlitz
+PrivacyPolicy
